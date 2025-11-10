@@ -1,0 +1,13 @@
+/* .SquareCS{
+height: 25px;    
+background-color: aqua;
+} */
+
+.SquareCS {
+    width: 100px;
+    height: 100px;
+    font-size: 2rem;
+    border: 2px solid #333;
+    background: #eee;
+    cursor: pointer;
+  }
